@@ -2,6 +2,8 @@
 
 Small script to convert midi files into FoxDot code (A python live coding framework) to generate covers through python commands.
 
+Related project — [audio2strudel](https://github.com/mathigatti/audio2strudel) turns recordings into playable Strudel code using samples from the audio itself.
+
 You can see a demo on this youtube video:
 
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/fCMHcZfPvDA/0.jpg)](https://www.youtube.com/watch?v=fCMHcZfPvDA)
